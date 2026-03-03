@@ -12,6 +12,45 @@
 
 
 
+@media(min-width: 800px) and (max-height:480px) {
+  .fix {
+  position: relative;
+  top: -110px;
+}
+
+.fix-h {
+  height: 220vh;
+}
+
+.fix-2 {
+  height: 90vh !important;
+}
+}
+
+@media(min-width: 960px) and (max-height:600px) {
+  .fix {
+  top: -150px;
+}
+
+.fix-h {
+  height: 100vh;
+}
+
+.fix-2 {
+  height: 75vh !important;
+}
+}
+
+
+@media(min-width: 1024px)and (max-height:600px) {
+
+
+.fix-h {
+  height: 150vh;
+}
+
+}
+
 
 
 body {
