@@ -32,15 +32,15 @@ const Home = () => {
            </section>
            <section className='relative md:top-55 xl:top-60  md-3:top-30 px-5 lg:p-14.5 md-2:p-10 
            2xl:p-40 lg:left-[-1em] text-center'>
-                <img src={WhyUse} className='w-screen  h-[95vh]  lg:h-[75vh] xl:h-[80vh] rounded-lg' />
+                <img src={WhyUse} className='w-screen   fix-2 h-[95vh] md:h-[70vh] md-2:h-[60vh] lg:h-[75vh] xl:h-[80vh] rounded-lg' />
                 <div className='absolute top-20 p-7 md:p-15 lg:p-0 lg:top-30 xl:top-50 2xl:top-55 left-[5%]
-                 lg:left-[30%] w-[90%] lg:w-[40%] text-white'>
+                 lg:left-[30%] w-[90%] lg:w-[40%] text-white '>
                   <h2 className='font-bold text-[1.7rem]  mb-4'>Why choose us?</h2>
                   <p>A large part of our role is choosing which particular coffees will be featured in our range. This means working closely with the best coffee growers to give you a more impactful experience on every level.</p>
                 </div>
                <div className='flex flex-col md:flex-row md:flex-wrap md:gap-6
                 md:items-center md:justify-center space-between items-center relative -top-80
-                md:-top-40 md-3:-top-75 lg:-top-40 xl:left-0 px-3'>
+                 md-3:-top-75 lg:-top-40 fix xl:left-0 px-3'>
                   
                    {
                   WhyChoose.map((item, index) => (

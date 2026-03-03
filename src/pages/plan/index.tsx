@@ -52,11 +52,13 @@ const CreateYourPlan = () => {
      <MainWrapper>
            <HeroContainer photoType={HeroBank.Plan} type='Plan'
                  title={title} subtitle={subtitle}  btnActive={false} />
-                 <section className='relative px-5 md:px-10 md:my-20 lg:p-14.5 xl:p-20 lg:left-[-1em] my-7 text-white'>
-                    <img src={Steps} className='w-screen  h-[220vh] md:h-125 lg:h-[140vh] xl:h-137.5  rounded-lg' />
+                 <section className='relative px-5 md:px-10  md:my-20 lg:p-14.5 xl:p-20 lg:left-[-1em] my-7 text-white'>
+                    <img src={Steps} className='w-screen h-[220vh] md:h-[110vh] fix-h  lg:h-[140vh] xl:h-137.5  rounded-lg' />
                                       
-                     <div className=' flex flex-col md:flex-row items-center justify-center  flex-wrap px-2 lg:px-0 lg:flex-row my-2 
-                      lg:my-0 gap-2 absolute top-5 lg:gap-x-19 xl:gap-x-15  lg:left-0 xl:left-30 xl:top-50 lg:top-20'>
+                     <div className=' flex flex-col md:flex-row items-center 
+                     justify-center  flex-wrap px-2 lg:px-0 lg:flex-row my-2 
+                      lg:my-0 gap-2 absolute top-5 lg:gap-x-19 xl:gap-x-15 
+                       lg:left-0 xl:left-30 xl:top-50 lg:top-20 s'>
                           <div className='absolute w-300 left-2 -top-25'><BubbleLineBlack /></div>   
                                      {
                                       BlackData.map((item,index) => (
